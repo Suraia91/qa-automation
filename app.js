@@ -1,6 +1,8 @@
 
 function validarUtilizador(nome) {
-    if (nome.length >= 3) {
+    const nomeLimpo = nome.trim();
+
+    if (nomeLimpo.length >= 3) {
         return "Válido";
     } else {
         return "Inválido";
